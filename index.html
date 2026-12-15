@@ -3,16 +3,16 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Ренат Богданов — разработчик C++ и Python</title>
+    <title>Ренат Богданов — разработчик C++, Python и .NET</title>
     <meta
       name="description"
-      content="Портфолио Рената Богданова: 3D-движок на C++ и Vulkan, мобильное приложение в RuStore, программы на Python, C# и Java, проекты для микроконтроллеров ESP32."
+      content="Портфолио Рената Богданова: 3D-движок на C++ и Vulkan, проекты на Python и C# (.NET), Android-приложение в RuStore, веб-сервисы и устройства на ESP32."
     />
     <meta name="theme-color" content="#ffffff" />
-    <meta property="og:title" content="Ренат Богданов — разработчик C++ и Python" />
+    <meta property="og:title" content="Ренат Богданов — разработчик C++, Python и .NET" />
     <meta
       property="og:description"
-      content="Приложения, веб-сервисы, игры, 3D-графика и программы под микроконтроллеры — от идеи до рабочего результата."
+      content="Приложения, веб-сервисы, 3D-графика, игры и программы под микроконтроллеры — от идеи до рабочего результата."
     />
     <meta property="og:type" content="website" />
     <link
@@ -95,7 +95,7 @@
           <div>
             <h1 id="t-home">Создаю движки, сервисы и приложения</h1>
             <p class="lead">
-              Программист на C++, Python и Kotlin. Делаю приложения, веб-сервисы, игры и программы под
+              Пишу на C++, Python, C# (.NET) и Kotlin. Делаю приложения, веб-сервисы, игры и программы под
               железо — от идеи до рабочего результата.
             </p>
             <div class="btns">
@@ -177,8 +177,8 @@
           <div>
             <dt>Веб, мобильные и десктоп</dt>
             <dd>
-              Kotlin (Android), C# (ASP.NET, Entity Framework), Java (Vaadin), HTML, CSS, JavaScript, REST
-              API
+              Kotlin (Android), C# / .NET (ASP.NET, Entity Framework), Java (Vaadin), HTML, CSS, JavaScript,
+              REST API
             </dd>
           </div>
           <div>
@@ -478,23 +478,33 @@
           <article class="card">
             <figure class="shot">
               <svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
-                <rect x="8" y="8" width="144" height="84" rx="6" fill="var(--tint)" /></svg
-              ><span>Заглушка · img/games.png</span
+                <rect
+                  x="8"
+                  y="8"
+                  width="144"
+                  height="84"
+                  rx="6"
+                  fill="var(--bg)"
+                  stroke="var(--ink)"
+                  stroke-width="1.5"
+                />
+                <rect x="16" y="18" width="128" height="64" rx="4" fill="var(--tint)" /></svg
+              ><span>Заглушка · img/wallpaper.png</span
               ><img
-                src="img/games.png"
-                alt="Скриншот игры BugBounty"
+                src="img/wallpaper.png"
+                alt="Скриншот приложения «Рулон обоев»"
                 onload="this.closest('.shot').classList.add('loaded')"
                 onerror="this.remove()"
               />
             </figure>
-            <h3>Игры</h3>
+            <h3>Рулон обоев</h3>
             <p>
-              Выпустил аркаду <a href="https://vkplay.ru/play/game/bugbounty-50301/">BugBounty в VK Play</a>.
-              Остальные прототипы и небольшие игры выкладываю на
-              <a href="https://renboru.itch.io/">itch.io</a>.
+              Программа для Windows, которая ставит обои на рабочий стол из готовых коллекций — лёгкий
+              учебный аналог Wallpaper Engine.
+              <a href="https://github.com/RenatBogdanov/CSharpWallpaper">Код на GitHub</a>.
             </p>
             <div class="stack">
-              <span>Godot</span><span>Unity</span><span>Ren'Py</span><span>Pygame</span>
+              <span>C#</span><span>.NET</span><span>ASP.NET</span><span>Entity Framework</span><span>SQLite</span>
             </div>
           </article>
           <article class="card">
@@ -528,33 +538,23 @@
           <article class="card">
             <figure class="shot">
               <svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
-                <rect
-                  x="8"
-                  y="8"
-                  width="144"
-                  height="84"
-                  rx="6"
-                  fill="var(--bg)"
-                  stroke="var(--ink)"
-                  stroke-width="1.5"
-                />
-                <rect x="16" y="18" width="128" height="64" rx="4" fill="var(--tint)" /></svg
-              ><span>Заглушка · img/wallpaper.png</span
+                <rect x="8" y="8" width="144" height="84" rx="6" fill="var(--tint)" /></svg
+              ><span>Заглушка · img/games.png</span
               ><img
-                src="img/wallpaper.png"
-                alt="Скриншот приложения «Рулон обоев»"
+                src="img/games.png"
+                alt="Скриншот игры BugBounty"
                 onload="this.closest('.shot').classList.add('loaded')"
                 onerror="this.remove()"
               />
             </figure>
-            <h3>Рулон обоев</h3>
+            <h3>Игры</h3>
             <p>
-              Программа для Windows, которая ставит обои на рабочий стол из готовых коллекций — лёгкий
-              учебный аналог Wallpaper Engine.
-              <a href="https://github.com/RenatBogdanov/CSharpWallpaper">Код на GitHub</a>.
+              Выпустил аркаду <a href="https://vkplay.ru/play/game/bugbounty-50301/">BugBounty в VK Play</a>.
+              Остальные прототипы и небольшие игры выкладываю на
+              <a href="https://renboru.itch.io/">itch.io</a>.
             </p>
             <div class="stack">
-              <span>C#</span><span>ASP.NET</span><span>Entity Framework</span><span>SQLite</span>
+              <span>Godot</span><span>Unity</span><span>Ren'Py</span><span>Pygame</span>
             </div>
           </article>
           <article class="card">
@@ -569,6 +569,16 @@
             </div>
           </article>
           <article class="card">
+            <h3>Учебные работы и алгоритмы</h3>
+            <p>
+              Курсовая по ООП и лабораторные по структурам данных на C++, много лабораторных на C# и .NET,
+              первые эксперименты с OpenGL, а для тонуса — задачки на Codewars и LeetCode.
+            </p>
+            <div class="stack">
+              <span>C++</span><span>C# / .NET</span><span>ООП</span><span>Структуры данных</span><span>OpenGL</span>
+            </div>
+          </article>
+          <article class="card">
             <h3>Промышленная автоматизация</h3>
             <p>
               Дипломный проект — программа управления дробильным комплексом для контроллеров Regul. До
@@ -577,16 +587,6 @@
             </p>
             <div class="stack">
               <span>Astra.IDE</span><span>Codesys</span><span>EasyBuilder</span><span>ПТК «СУРА»</span><span>TIA Portal 16</span>
-            </div>
-          </article>
-          <article class="card">
-            <h3>Учебные работы и алгоритмы</h3>
-            <p>
-              Курсовая по ООП и лабораторные по структурам данных на C++, первые эксперименты с OpenGL, а
-              для тонуса — алгоритмические задачки на Codewars и LeetCode.
-            </p>
-            <div class="stack">
-              <span>C++</span><span>ООП</span><span>Структуры данных</span><span>OpenGL</span>
             </div>
           </article>
         </div>
@@ -608,7 +608,7 @@
           </figure>
           <div>
             <p class="name">Ренат Богданов</p>
-            <p class="sub">Разработчик C++ и Python · 4 курс ЧГУ (выпуск 2027)</p>
+            <p class="sub">Разработчик C++, Python и .NET · 4 курс ЧГУ (выпуск 2027)</p>
             <div class="btns"><a class="btn main" href="resume.pdf">Скачать резюме (PDF)</a></div>
           </div>
         </div>
@@ -646,7 +646,7 @@
               <b>Учебные проекты и диплом</b
               ><small
                 >Автоматизация дробильного комплекса (диплом), учёт склада на Java + Vaadin, «Рулон обоев»
-                на C# + ASP.NET, работы на C++</small
+                и лабы на C# / .NET, работы на C++</small
               >
             </div>
             <p style="color: var(--mute)">
