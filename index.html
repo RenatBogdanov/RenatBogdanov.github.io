@@ -29,7 +29,7 @@
       document.documentElement.className += ' js';
     </script>
     <script type="module" crossorigin src="./assets/index-BNWoGnMQ.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DrHeE68x.css?v=6">
+    <link rel="stylesheet" crossorigin href="./assets/index-DrHeE68x.css?v=7">
   </head>
   <body>
     <canvas id="bg" aria-hidden="true"></canvas>
@@ -58,8 +58,8 @@
           <div>
             <h1 id="t-home">Создаю движки, сервисы и софт</h1>
             <p class="lead">
-              Разработчик C++ и Python, студент 4 курса «Программной инженерии» (ЧГУ). Графика на Vulkan,
-              Android на Kotlin, микроконтроллеры ESP32. Открыт к предложениям на позицию Junior.
+              Пишу на C++, Python и Kotlin — от собственного 3D-движка на Vulkan и прошивок под ESP32 до
+              бэкенда и Android-приложений.
             </p>
             <div class="btns">
               <a class="btn main" href="#projects">Смотреть проекты</a
@@ -112,15 +112,15 @@
           <a class="feat" href="#projects"
             ><h3>Renboru Engine</h3>
             <p>Собственный 3D-движок: рендер и шейдеры на Vulkan с нуля, ECS, физика, редактор.</p>
-            <p class="stack">C++ · Vulkan · EnTT · Jolt</p></a
+            <div class="stack"><span>C++</span><span>Vulkan</span><span>EnTT</span><span>Jolt</span></div></a
           ><a class="feat" href="#projects"
             ><h3>RSS-читалка</h3>
             <p>Android-приложение в RuStore с ранжированием TF-IDF и оптимизацией под 120 Гц.</p>
-            <p class="stack">Kotlin · Android · TF-IDF</p></a
+            <div class="stack"><span>Kotlin</span><span>Android</span><span>TF-IDF</span></div></a
           ><a class="feat" href="#projects"
             ><h3>Часы и 3D на ESP32-C3</h3>
             <p>Физический гаджет в самодельном корпусе: секундомер, RTC и 3D-сцена на OLED.</p>
-            <p class="stack">C++ · Arduino · ESP32-C3</p></a
+            <div class="stack"><span>C++</span><span>Arduino</span><span>ESP32-C3</span></div></a
           >
         </div>
 
@@ -205,7 +205,9 @@
               трава, освещение, туман и bloom. Встроенный редактор на Dear ImGui, сцена на ECS (EnTT) и
               физика Jolt.
             </p>
-            <p class="stack">C++ · Vulkan · EnTT · Jolt · Dear ImGui</p>
+            <div class="stack">
+              <span>C++</span><span>Vulkan</span><span>EnTT</span><span>Jolt</span><span>Dear ImGui</span>
+            </div>
             <p class="meta">Закрытый репозиторий (пока не выложен в открытый доступ)</p>
           </div>
           <details class="case">
@@ -279,7 +281,9 @@
               Android-приложение для чтения новостей и блогов с персональной лентой «Для вас». В проекте
               отвечал за бэкенд-логику, алгоритм рекомендаций TF-IDF, работу с локальной БД и её оптимизацию.
             </p>
-            <p class="stack">Kotlin · Android · TF-IDF · SQLite</p>
+            <div class="stack">
+              <span>Kotlin</span><span>Android</span><span>TF-IDF</span><span>SQLite</span>
+            </div>
             <p class="meta">
               <a href="https://www.rustore.ru/catalog/app/com.example.rss_chsu">Скачать в RuStore</a>
             </p>
@@ -340,7 +344,9 @@
               SSD1306 (128×64) и модулем реального времени DS1302. Три режима: секундомер, часы и 3D-анимация
               с космическим кораблём.
             </p>
-            <p class="stack">C++ · Arduino · ESP32-C3 · U8g2 · RTC DS1302</p>
+            <div class="stack">
+              <span>C++</span><span>Arduino</span><span>ESP32-C3</span><span>U8g2</span><span>RTC DS1302</span>
+            </div>
             <p class="meta">
               <a href="https://github.com/RenatBogdanov/ESP32-C3-Stopwatch">Код и схема на GitHub</a>
             </p>
@@ -394,7 +400,9 @@
               Остальные прототипы и небольшие игры на Godot, Unity, Ren'Py и Pygame выложены на
               <a href="https://renboru.itch.io/">itch.io</a>.
             </p>
-            <p class="stack">Godot · Unity · Ren'Py · Pygame</p>
+            <div class="stack">
+              <span>Godot</span><span>Unity</span><span>Ren'Py</span><span>Pygame</span>
+            </div>
           </article>
           <article class="card">
             <figure class="shot">
@@ -422,7 +430,7 @@
               Веб-приложение для магазина офисной мебели: дашборд с аналитикой выручки и остатков,
               каталог, оформление продаж и справочники категорий, производителей и поставщиков.
             </p>
-            <p class="stack">Java · Vaadin · SQLite</p>
+            <div class="stack"><span>Java</span><span>Vaadin</span><span>SQLite</span></div>
           </article>
           <article class="card">
             <figure class="shot">
@@ -452,7 +460,9 @@
               учебный аналог Wallpaper Engine.
               <a href="https://github.com/RenatBogdanov/CSharpWallpaper">Код на GitHub</a>.
             </p>
-            <p class="stack">C# · ASP.NET · Entity Framework · SQLite</p>
+            <div class="stack">
+              <span>C#</span><span>ASP.NET</span><span>Entity Framework</span><span>SQLite</span>
+            </div>
           </article>
           <article class="card">
             <h3>Боты, LLM и утилиты на Python</h3>
@@ -462,7 +472,9 @@
               утилита выгрузки веб-контента с читалкой на Tkinter и скрипт раскладки PDF под печать
               брошюрой.
             </p>
-            <p class="stack">Python · LLM API · Tkinter · парсинг · PDF</p>
+            <div class="stack">
+              <span>Python</span><span>LLM API</span><span>Tkinter</span><span>Парсинг</span><span>PDF</span>
+            </div>
           </article>
           <article class="card">
             <h3>Промышленная автоматизация (диплом)</h3>
@@ -472,7 +484,9 @@
               на ПТК «СУРА», затем перешёл на TIA Portal 16. Развиваться планирую в классической
               разработке, но этот опыт дал хорошую базу по логике реального времени.
             </p>
-            <p class="stack">Astra.IDE · Codesys · EasyBuilder · ПТК «СУРА» · TIA Portal 16</p>
+            <div class="stack">
+              <span>Astra.IDE</span><span>Codesys</span><span>EasyBuilder</span><span>ПТК «СУРА»</span><span>TIA Portal 16</span>
+            </div>
           </article>
           <article class="card">
             <h3>Учебные работы и алгоритмы</h3>
@@ -480,7 +494,9 @@
               Курсовая по ООП (IDE_OOP_Coursework) и лабораторные по структурам данных (Struct2025) на C++,
               изучение OpenGL, решение алгоритмических задач на Codewars и LeetCode.
             </p>
-            <p class="stack">C++ · ООП · структуры данных · OpenGL</p>
+            <div class="stack">
+              <span>C++</span><span>ООП</span><span>Структуры данных</span><span>OpenGL</span>
+            </div>
           </article>
         </div>
       </section>
