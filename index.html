@@ -6,7 +6,7 @@
     <title>Ренат Богданов — разработчик C++ и Python</title>
     <meta
       name="description"
-      content="Портфолио Рената Богданова, студента «Программной инженерии»: собственный 3D-движок на C++ и Vulkan, игры, Python, мобильное приложение. Ищу стажировку."
+      content="Портфолио Рената Богданова, студента «Программной инженерии»: собственный 3D-движок Renboru Engine на C++ и Vulkan, игры, Python, Java/Vaadin, мобильное приложение. Ищу стажировку."
     />
     <meta name="theme-color" content="#ffffff" />
     <meta property="og:title" content="Ренат Богданов — разработчик C++ и Python" />
@@ -29,7 +29,7 @@
       document.documentElement.className += ' js';
     </script>
     <script type="module" crossorigin src="./assets/index-BNWoGnMQ.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DrHeE68x.css">
+    <link rel="stylesheet" crossorigin href="./assets/index-DrHeE68x.css?v=2">
   </head>
   <body>
     <canvas id="bg" aria-hidden="true"></canvas>
@@ -110,13 +110,13 @@
         <h2 style="margin-top: clamp(48px, 8vw, 80px)">Главное</h2>
         <div class="grid3">
           <a class="feat" href="#projects"
-            ><h3>Собственный 3D-движок</h3>
-            <p>Vulkan, ECS, физика и редактор — написано с нуля.</p>
+            ><h3>Renboru Engine</h3>
+            <p>Собственный 3D-движок: Vulkan, ECS, физика, террейн и редактор с нуля.</p>
             <p class="stack">C++ · Vulkan · EnTT · Jolt</p></a
           ><a class="feat" href="#projects"
             ><h3>RSS-читалка</h3>
-            <p>Мобильное приложение, которое подбирает статьи под читателя.</p>
-            <p class="stack">Рекомендательный алгоритм</p></a
+            <p>Android-приложение, которое подбирает статьи под читателя. Доступно в RuStore.</p>
+            <p class="stack">Android · Рекомендации</p></a
           ><a class="feat" href="#projects"
             ><h3>Боты и ИИ-агенты</h3>
             <p>Автоматизация на Python и языковых моделях.</p>
@@ -144,22 +144,22 @@
           </div>
           <div>
             <dt>Веб и мобильные</dt>
-            <dd>HTML, CSS, JavaScript; мобильное приложение <span class="todo">[стек]</span></dd>
+            <dd>HTML, CSS, JavaScript; Java, Vaadin; мобильная разработка (Android)</dd>
           </div>
           <div>
             <dt>Инструменты</dt>
-            <dd>Git и GitHub, <span class="todo">[CMake, Linux]</span>, SQL (осваиваю)</dd>
+            <dd>Git и GitHub, <span class="todo">[CMake, Linux]</span>, SQL / SQLite</dd>
           </div>
         </dl>
         <div class="now">
-          <p><b>Сейчас:</b> развиваю движок на Vulkan и ищу команду, где можно писать на C++ или Python.</p>
+          <p><b>Сейчас:</b> развиваю Renboru Engine и ищу команду, где можно писать на C++ или Python.</p>
         </div>
       </section>
 
       <section id="projects" data-title="Проекты" aria-labelledby="t-projects">
         <h1 class="h2" id="t-projects">Проекты</h1>
         <p class="lead" style="margin-top: 0">
-          Три главных проекта с разбором и другие работы. Код — на
+          Три главных проекта с разбором и другие работы. Публичный код — на
           <a href="https://github.com/RenatBogdanov">GitHub</a>.
         </p>
         <article class="proj">
@@ -203,21 +203,17 @@
               <polygon points="68,47 84,56 84,74 68,65" fill="var(--ink)" />
               <polygon points="84,56 100,47 100,65 84,74" fill="var(--acc)" /></svg
             ><span>Заглушка · img/engine.png</span
-            ><img src="img/engine.png" alt="Скриншот движка" onerror="this.remove()" />
+            ><img src="img/engine.png" alt="Скриншот редактора Renboru Engine" onerror="this.remove()" />
           </figure>
           <div>
-            <h3>Собственный 3D-движок</h3>
+            <h3>Renboru Engine — собственный 3D-движок</h3>
             <p>
               Игровой движок на C++: рендер на Vulkan, сцена на ECS (EnTT), физика Jolt, редактор и отладка на
-              Dear ImGui.
-              <span class="todo">[Что уже работает: модели, освещение, тени, редактор сцены]</span>
+              Dear ImGui. Работает процедурная генерация террейна, шейдер травы (fur-материал), загрузка
+              3D-моделей, отсечение объектов (culling), иерархия сцены, инспектор и гизмо трансформации.
             </p>
             <p class="stack">C++ · Vulkan · EnTT · Jolt · ImGui</p>
-            <p class="meta">
-              <a href="https://github.com/RenatBogdanov">Код на GitHub</a>
-              <span class="todo">[точная ссылка]</span> ·
-              <span class="todo">[демо или видео, если есть]</span>
-            </p>
+            <p class="meta">Закрытый репозиторий (пока не выложен в открытый доступ)</p>
             <details class="case">
               <summary>Разбор проекта</summary>
               <dl>
@@ -240,13 +236,14 @@
                   <dd>
                     <ul>
                       <li>
-                        Построил рендер на Vulkan:
-                        <span class="todo"
-                          >[swapchain, пайплайны, шейдеры, загрузка моделей — что реализовано]</span
-                        >.
+                        Построил рендер на Vulkan: загрузка моделей, процедурный террейн по шуму, шейдер
+                        травы и отсечение невидимых объектов (frustum culling).
                       </li>
                       <li>Организовал сцену на ECS (EnTT): данные отдельно от логики.</li>
-                      <li>Подключил физику Jolt и интерфейс отладки на Dear ImGui.</li>
+                      <li>
+                        Подключил физику Jolt и редактор на Dear ImGui: иерархия объектов, инспектор
+                        компонентов, гизмо и статистика кадра.
+                      </li>
                       <li><span class="todo">[Трудность и как её решил — один-два пункта]</span></li>
                     </ul>
                   </dd>
@@ -254,9 +251,8 @@
                 <div>
                   <dt>Результат</dt>
                   <dd>
-                    <span class="todo"
-                      >[Что можно показать; число объектов или FPS — только если измеряли]</span
-                    >. Код открыт.
+                    Работающий редактор сцены с террейном, травой и объектами (~124 FPS / 8.08 мс, 18 draw
+                    calls на RTX 3050 Laptop GPU). Проект активно развивается в закрытом репозитории.
                   </dd>
                 </div>
                 <div>
@@ -268,7 +264,7 @@
           </div>
         </article>
         <article class="proj">
-          <figure class="shot">
+          <figure class="shot contain">
             <svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
               <rect
                 x="52"
@@ -305,18 +301,19 @@
                 stroke-width="3"
                 stroke-linecap="round"
               /></svg
-            ><span>Заглушка · img/rss.png</span
-            ><img src="img/rss.png" alt="Скриншот RSS-читалки" onerror="this.remove()" />
+            ><span>Заглушка · img/rss.jpg</span
+            ><img src="img/rss.jpg" alt="Скриншот RSS-читалки" onerror="this.remove()" />
           </figure>
           <div>
             <h3>RSS-читалка с рекомендациями</h3>
             <p>
-              Мобильное приложение, которое поднимает наверх статьи, подходящие читателю: учитывает, что он
-              открывает, дочитывает и пропускает.
+              Мобильное Android-приложение для чтения новостей и блогов без рекламы. Поднимает наверх статьи
+              во вкладке «Для вас» — учитывает, что читатель открывает, дочитывает и пропускает.
             </p>
-            <p class="stack"><span class="todo">[платформа и стек]</span></p>
+            <p class="stack">Android · RSS · Рекомендательный алгоритм</p>
             <p class="meta">
-              <a href="https://github.com/RenatBogdanov">Код на GitHub</a> <span class="todo">[ссылка]</span>
+              <a href="https://www.rustore.ru/catalog/app/com.example.rss_chsu">Скачать в RuStore</a> ·
+              <a href="https://github.com/RenatBogdanov">GitHub</a>
             </p>
             <details class="case">
               <summary>Разбор проекта</summary>
@@ -339,10 +336,10 @@
                   <dt>Что сделал</dt>
                   <dd>
                     <ul>
-                      <li>Сделал приложение: подписки, лента, чтение.</li>
+                      <li>Сделал Android-приложение: подписки, лента, поиск, закладки, чтение.</li>
                       <li>Собирал действия пользователя: открытия, время чтения, пропуски.</li>
                       <li>
-                        Реализовал ранжирование:
+                        Реализовал персонализированную вкладку «Для вас»:
                         <span class="todo">[как считается рейтинг — темы, источники, ключевые слова]</span>.
                       </li>
                     </ul>
@@ -351,8 +348,7 @@
                 <div>
                   <dt>Результат</dt>
                   <dd>
-                    Лента подстраивается под активность читателя.
-                    <span class="todo">[как проверяли и что улучшилось]</span>
+                    Опубликовано в RuStore, лента подстраивается под активность читателя.
                   </dd>
                 </div>
                 <div>
@@ -464,15 +460,50 @@
                   stroke-linejoin="round"
                 /></svg
               ><span>Заглушка · img/games.png</span
-              ><img src="img/games.png" alt="Скриншот игры" onerror="this.remove()" />
+              ><img src="img/games.png" alt="Скриншот игры BugBounty" onerror="this.remove()" />
             </figure>
             <h3>Игры</h3>
             <p>
-              Прототипы и игры на Godot, Unity, Ren'Py и Pygame.
-              <a href="https://renboru.itch.io/">Все игры на itch.io</a>
-              <span class="todo">[2–3 лучшие игры с названиями]</span>
+              Прототипы и игры на Godot, Unity, Ren'Py и Pygame. Выпустил
+              <a href="https://vkplay.ru/play/game/bugbounty-50301/">BugBounty в VK Play</a>, остальные
+              проекты — на <a href="https://renboru.itch.io/">itch.io</a>.
             </p>
             <p class="stack">Godot · Unity · Ren'Py · Pygame</p>
+          </article>
+          <article class="card">
+            <figure class="shot">
+              <svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+                <rect
+                  x="8"
+                  y="8"
+                  width="144"
+                  height="84"
+                  rx="6"
+                  fill="var(--bg)"
+                  stroke="var(--ink)"
+                  stroke-width="1.5"
+                />
+                <rect x="16" y="18" width="32" height="16" rx="3" fill="var(--tint)" />
+                <rect x="54" y="18" width="32" height="16" rx="3" fill="var(--tint)" />
+                <rect x="92" y="18" width="52" height="16" rx="3" fill="var(--acc)" />
+                <rect x="20" y="64" width="12" height="18" rx="2" fill="var(--acc)" />
+                <rect x="38" y="52" width="12" height="30" rx="2" fill="var(--ink)" />
+                <rect x="56" y="44" width="12" height="38" rx="2" fill="var(--acc)" />
+                <rect x="74" y="56" width="12" height="26" rx="2" fill="var(--ink)" />
+                <circle cx="118" cy="63" r="16" fill="none" stroke="var(--acc)" stroke-width="6" /></svg
+              ><span>Заглушка · img/furniture.png</span
+              ><img
+                src="img/furniture.png"
+                alt="Скриншот веб-приложения «Офисная мебель — Учёт склада и продаж»"
+                onerror="this.remove()"
+              />
+            </figure>
+            <h3>Учёт склада и продаж (курсовая)</h3>
+            <p>
+              Веб-приложение для магазина офисной мебели: дашборд с аналитикой выручки и остатков,
+              каталог, оформление продаж и справочники категорий, производителей и поставщиков.
+            </p>
+            <p class="stack">Java · Vaadin · SQLite</p>
           </article>
           <article class="card">
             <h3>Нейросети и данные</h3>
@@ -529,18 +560,22 @@
           <div>
             <h3 style="margin-bottom: 18px">Опыт</h3>
             <div class="item">
-              <b>Собственный 3D-движок</b><small>2025 — настоящее время · C++, Vulkan</small>
+              <b>Renboru Engine (собственный 3D-движок)</b
+              ><small>2025 — настоящее время · C++, Vulkan</small>
             </div>
             <div class="item">
-              <b>RSS-читалка, боты и агенты, игры</b
+              <b>RSS-читалка (RuStore), боты и агенты, игры (VK Play, itch.io)</b
               ><small><span class="todo">[периоды]</span> · личные проекты</small>
             </div>
             <div class="item">
               <b>Учебные проекты ЧГУ</b
-              ><small>Курсовая по ООП, лабораторные по структурам данных, OpenGL</small>
+              ><small
+                >Веб-приложение учёта склада на Java + Vaadin + SQLite, курсовая по ООП (C++), структуры
+                данных, OpenGL</small
+              >
             </div>
             <p style="color: var(--mute)">
-              Официального опыта работы пока нет — вместо него проекты с открытым кодом.
+              Официального опыта работы пока нет — вместо него личные и учебные проекты.
             </p>
           </div>
         </div>
@@ -556,6 +591,14 @@
           <li>Telegram <a href="https://t.me/r_bog">t.me/r_bog</a></li>
           <li>GitHub <a href="https://github.com/RenatBogdanov">github.com/RenatBogdanov</a></li>
           <li>itch.io <a href="https://renboru.itch.io/">renboru.itch.io</a></li>
+          <li>
+            VK Play
+            <a href="https://vkplay.ru/play/game/bugbounty-50301/">BugBounty</a>
+          </li>
+          <li>
+            RuStore
+            <a href="https://www.rustore.ru/catalog/app/com.example.rss_chsu">RSS читалка</a>
+          </li>
           <li>hh.ru <span class="todo">[публичная ссылка на резюме]</span></li>
           <li>Почта <span class="todo">[e-mail]</span></li>
         </ul>
@@ -563,9 +606,7 @@
     </main>
 
     <footer>
-      <div class="wrap">
-        © 2026 Ренат Богданов · Сайт написан вручную в Череповце: HTML, CSS, немного шейдеров
-      </div>
+      <div class="wrap">© 2026 Ренат Богданов</div>
     </footer>
   </body>
 </html>
