@@ -29,7 +29,7 @@
       document.documentElement.className += ' js';
     </script>
     <script type="module" crossorigin src="./assets/index-BNWoGnMQ.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DrHeE68x.css?v=7">
+    <link rel="stylesheet" crossorigin href="./assets/index-DrHeE68x.css?v=9">
   </head>
   <body>
     <canvas id="bg" aria-hidden="true"></canvas>
@@ -141,7 +141,7 @@
             <dt>Веб, мобильные и десктоп</dt>
             <dd>
               Kotlin (Android, БД и оптимизация), C# (ASP.NET, Entity Framework), Java (Vaadin, SQLite),
-              HTML, CSS, JavaScript
+              HTML, CSS, JavaScript, REST API
             </dd>
           </div>
           <div>
@@ -150,7 +150,7 @@
           </div>
           <div>
             <dt>Инструменты</dt>
-            <dd>Git, GitHub, CMake, Linux, SQL / SQLite</dd>
+            <dd>Git, GitHub, CMake, Linux, SQL (MySQL, SQLite)</dd>
           </div>
           <div>
             <dt>Промышленная автоматизация</dt>
@@ -382,6 +382,68 @@
 
         <h2 style="margin-top: 24px">Другие работы</h2>
         <div class="grid">
+          <article class="card wide duo">
+            <div class="wide-imgs">
+              <figure class="shot">
+                <svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+                  <rect
+                    x="8"
+                    y="8"
+                    width="144"
+                    height="84"
+                    rx="6"
+                    fill="var(--bg)"
+                    stroke="var(--ink)"
+                    stroke-width="1.5"
+                  /></svg
+                ><span>Заглушка · img/renbo.png</span
+                ><img
+                  src="img/renbo.png"
+                  alt="Скриншот сайта renbo.ru"
+                  onload="this.closest('.shot').classList.add('loaded')"
+                  onerror="this.remove()"
+                />
+              </figure>
+              <figure class="shot">
+                <svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+                  <rect
+                    x="8"
+                    y="8"
+                    width="144"
+                    height="84"
+                    rx="6"
+                    fill="var(--ink)"
+                    stroke="var(--ink)"
+                    stroke-width="1.5"
+                  /></svg
+                ><span>Заглушка · img/renbo-editor.png</span
+                ><img
+                  src="img/renbo-editor.png"
+                  alt="Блочный редактор статей Blocky Article Editor для renbo.ru"
+                  onload="this.closest('.shot').classList.add('loaded')"
+                  onerror="this.remove()"
+                />
+              </figure>
+            </div>
+            <div>
+              <h3>renbo.ru — сайт статей и блочный редактор</h3>
+              <p>
+                Собственный сайт на виртуальном хостинге Timeweb (начинался как прото-страничка с портфолио
+                и музыкальным плеером — от этого домена и появилось название Renboru). Под ограничения
+                статического хостинга без VPS собрал связку: ленту статей на HTML/CSS/JS (с проработкой
+                REST API и БД MySQL) и отдельное веб-приложение <strong>Blocky Article Editor</strong> —
+                блочный редактор с настройкой SEO, Open Graph, Schema.org (JSON-LD) и экспортом готовых
+                HTML-страниц. Настраивал Let's Encrypt Wildcard SSL, поддомены с маршрутизацией на сервер
+                друга (локальный аналог Roll20) и подключал рекламу Яндекса (РСЯ).
+              </p>
+              <p class="meta">
+                <a href="https://github.com/RenatBogdanov/renboru-main-page">Код основной страницы на GitHub</a>
+              </p>
+              <div class="stack">
+                <span>HTML / CSS / JS</span><span>REST API</span><span>MySQL</span><span>SEO · JSON-LD</span><span>DNS · SSL</span><span>РСЯ</span>
+              </div>
+            </div>
+          </article>
           <article class="card">
             <figure class="shot">
               <svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
@@ -528,7 +590,10 @@
               <b>Череповецкий государственный университет</b
               ><small>Бакалавриат, «Программная инженерия» · 4 курс, выпуск в 2027 году</small>
             </div>
-            <h3 style="margin: 36px 0 18px">Практика и курсы</h3>
+            <h3 style="margin: 36px 0 18px">Практика и активность</h3>
+            <div class="item">
+              <b>Хакатон от Т2</b><small>Участие в хакатоне идей проектов</small>
+            </div>
             <div class="item">
               <b>Алгоритмы и ИБ</b
               ><small>Задачи на Codewars и LeetCode; TryHackMe (в процессе)</small>
@@ -545,8 +610,8 @@
               ><small>2025 — н. в. · C++, Vulkan, EnTT, Jolt, Dear ImGui</small>
             </div>
             <div class="item">
-              <b>RSS-читалка (RuStore), ESP32-C3-Stopwatch, игры (VK Play, itch.io)</b
-              ><small>Личные проекты с релизами и открытым кодом · Kotlin, C++, Godot / Unity</small>
+              <b>RSS-читалка (RuStore), ESP32-C3-Stopwatch, renbo.ru, игры (VK Play, itch.io)</b
+              ><small>Личные проекты с релизами и открытым кодом · Kotlin, C++, REST API, MySQL</small>
             </div>
             <div class="item">
               <b>Проекты ЧГУ, диплом и пет-проекты</b
@@ -566,14 +631,28 @@
       <section id="contacts" data-title="Контакты" aria-labelledby="t-contacts">
         <h1 class="h2" id="t-contacts">Контакты</h1>
         <p class="lead" style="margin-top: 0">Быстрее всего отвечаю в Telegram.</p>
-        <ul class="links">
-          <li>Telegram <a href="https://t.me/r_bog">t.me/r_bog</a></li>
-          <li>Почта <a href="mailto:ren.bogdanov@gmail.com">ren.bogdanov@gmail.com</a></li>
-          <li>GitHub <a href="https://github.com/RenatBogdanov">github.com/RenatBogdanov</a></li>
-          <li>RuStore <a href="https://www.rustore.ru/catalog/app/com.example.rss_chsu">RSS читалка</a></li>
-          <li>VK Play <a href="https://vkplay.ru/play/game/bugbounty-50301/">BugBounty</a></li>
-          <li>itch.io <a href="https://renboru.itch.io/">renboru.itch.io</a></li>
-        </ul>
+        <div class="cols">
+          <div>
+            <h3 style="margin-bottom: 14px">Для связи</h3>
+            <ul class="links">
+              <li>Telegram <a href="https://t.me/r_bog">t.me/r_bog</a></li>
+              <li>VK <a href="https://vk.ru/bogdanov_renat">vk.ru/bogdanov_renat</a></li>
+              <li>Почта <a href="mailto:ren.bogdanov@gmail.com">ren.bogdanov@gmail.com</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 style="margin-bottom: 14px">Код и релизы</h3>
+            <ul class="links">
+              <li>GitHub <a href="https://github.com/RenatBogdanov">github.com/RenatBogdanov</a></li>
+              <li>
+                RuStore
+                <a href="https://www.rustore.ru/catalog/app/com.example.rss_chsu">RSS-читалка</a>
+              </li>
+              <li>VK Play <a href="https://vkplay.ru/play/game/bugbounty-50301/">BugBounty</a></li>
+              <li>itch.io <a href="https://renboru.itch.io/">renboru.itch.io</a></li>
+            </ul>
+          </div>
+        </div>
       </section>
     </main>
 
