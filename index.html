@@ -1,0 +1,571 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Ренат Богданов — разработчик C++ и Python</title>
+    <meta
+      name="description"
+      content="Портфолио Рената Богданова, студента «Программной инженерии»: собственный 3D-движок на C++ и Vulkan, игры, Python, мобильное приложение. Ищу стажировку."
+    />
+    <meta name="theme-color" content="#ffffff" />
+    <meta property="og:title" content="Ренат Богданов — разработчик C++ и Python" />
+    <meta
+      property="og:description"
+      content="Собственный 3D-движок на Vulkan, игры, боты и ИИ-агенты, мобильное приложение."
+    />
+    <meta property="og:type" content="website" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpolygon points='50,12 82,30 50,48 18,30' fill='%23ece6ff'/%3E%3Cpolygon points='18,30 50,48 50,86 18,68' fill='%23111'/%3E%3Cpolygon points='50,48 82,30 82,68 50,86' fill='%236b3fe8'/%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      document.documentElement.className += ' js';
+    </script>
+    <script type="module" crossorigin src="./assets/index-BNWoGnMQ.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DrHeE68x.css">
+  </head>
+  <body>
+    <canvas id="bg" aria-hidden="true"></canvas>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="#home">Ренат Богданов</a>
+        <button
+          class="burger"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav"
+          aria-label="Открыть меню"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <nav id="nav" aria-label="Разделы">
+          <a href="#home">Главная</a><a href="#projects">Проекты</a><a href="#resume">Резюме</a
+          ><a href="#contacts">Контакты</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <section id="home" data-title="Главная" aria-labelledby="t-home">
+        <div class="hero">
+          <div>
+            <h1 id="t-home">Пишу движки, игры и инструменты — от рендера до интерфейса</h1>
+            <p class="lead">
+              Студент «Программной инженерии» (ЧГУ). C++ и Vulkan, Python, игры. Ищу стажировку разработчика
+              C++ или Python.
+            </p>
+            <div class="btns">
+              <a class="btn main" href="#projects">Смотреть проекты</a
+              ><a class="btn" href="https://t.me/r_bog">Написать в Telegram</a>
+            </div>
+          </div>
+          <div class="toy">
+            <svg
+              id="cube"
+              viewBox="0 0 400 400"
+              role="img"
+              tabindex="0"
+              aria-label="Интерактивный 3D-куб: потяните мышью или нажмите стрелки, чтобы повернуть"
+            >
+              <g transform="rotate(-24 200 200)">
+                <path
+                  d="M15 200A185 68 0 0 1 385 200"
+                  fill="none"
+                  stroke="var(--acc)"
+                  stroke-width="2"
+                  stroke-dasharray="3 9"
+                  stroke-linecap="round"
+                />
+              </g>
+              <g id="cg" stroke="var(--ink)" stroke-width="3" stroke-linejoin="round">
+                <polygon class="f" />
+                <polygon class="f" />
+                <polygon class="f" />
+                <polygon class="f" />
+                <polygon class="f" />
+                <polygon class="f" />
+              </g>
+              <g transform="rotate(-24 200 200)">
+                <path
+                  d="M15 200A185 68 0 0 0 385 200"
+                  fill="none"
+                  stroke="var(--acc)"
+                  stroke-width="2"
+                  stroke-dasharray="3 9"
+                  stroke-linecap="round"
+                />
+              </g>
+              <circle id="sun" r="11" fill="var(--acc)" />
+            </svg>
+          </div>
+        </div>
+
+        <h2 style="margin-top: clamp(48px, 8vw, 80px)">Главное</h2>
+        <div class="grid3">
+          <a class="feat" href="#projects"
+            ><h3>Собственный 3D-движок</h3>
+            <p>Vulkan, ECS, физика и редактор — написано с нуля.</p>
+            <p class="stack">C++ · Vulkan · EnTT · Jolt</p></a
+          ><a class="feat" href="#projects"
+            ><h3>RSS-читалка</h3>
+            <p>Мобильное приложение, которое подбирает статьи под читателя.</p>
+            <p class="stack">Рекомендательный алгоритм</p></a
+          ><a class="feat" href="#projects"
+            ><h3>Боты и ИИ-агенты</h3>
+            <p>Автоматизация на Python и языковых моделях.</p>
+            <p class="stack">Python · LLM</p></a
+          >
+        </div>
+
+        <h2 style="margin-top: clamp(48px, 8vw, 80px)">Стек</h2>
+        <dl class="rows">
+          <div>
+            <dt>C++ и графика</dt>
+            <dd>C++, Vulkan, OpenGL, ECS (EnTT), Jolt Physics, Dear ImGui</dd>
+          </div>
+          <div>
+            <dt>Python</dt>
+            <dd>
+              Сайты и бэкенд <span class="todo">[Flask / Django / FastAPI]</span>; нейросети
+              <span class="todo">[PyTorch / TensorFlow / scikit-learn]</span>; данные
+              <span class="todo">[pandas, NumPy, Matplotlib]</span>; Pygame; боты и ИИ-агенты
+            </dd>
+          </div>
+          <div>
+            <dt>Игры</dt>
+            <dd>Godot, Unity (C#), Ren'Py, Pygame</dd>
+          </div>
+          <div>
+            <dt>Веб и мобильные</dt>
+            <dd>HTML, CSS, JavaScript; мобильное приложение <span class="todo">[стек]</span></dd>
+          </div>
+          <div>
+            <dt>Инструменты</dt>
+            <dd>Git и GitHub, <span class="todo">[CMake, Linux]</span>, SQL (осваиваю)</dd>
+          </div>
+        </dl>
+        <div class="now">
+          <p><b>Сейчас:</b> развиваю движок на Vulkan и ищу команду, где можно писать на C++ или Python.</p>
+        </div>
+      </section>
+
+      <section id="projects" data-title="Проекты" aria-labelledby="t-projects">
+        <h1 class="h2" id="t-projects">Проекты</h1>
+        <p class="lead" style="margin-top: 0">
+          Три главных проекта с разбором и другие работы. Код — на
+          <a href="https://github.com/RenatBogdanov">GitHub</a>.
+        </p>
+        <article class="proj">
+          <figure class="shot">
+            <svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+              <rect
+                x="8"
+                y="8"
+                width="144"
+                height="84"
+                rx="6"
+                fill="var(--bg)"
+                stroke="var(--ink)"
+                stroke-width="1.5"
+              />
+              <path d="M8 20H152" stroke="var(--ink)" stroke-width="1.5" />
+              <circle cx="16" cy="14" r="2" fill="var(--acc)" />
+              <circle cx="23" cy="14" r="2" fill="var(--ink)" />
+              <path
+                d="M14 30H42M14 38H36M14 46H44M14 54H32"
+                stroke="var(--ink)"
+                stroke-opacity=".35"
+                stroke-width="3"
+                stroke-linecap="round"
+              />
+              <path
+                d="M124 30H146M124 38H140M124 46H146"
+                stroke="var(--ink)"
+                stroke-opacity=".35"
+                stroke-width="3"
+                stroke-linecap="round"
+              />
+              <rect x="50" y="26" width="68" height="60" rx="4" fill="var(--tint)" />
+              <polygon
+                points="84,38 100,47 84,56 68,47"
+                fill="var(--bg)"
+                stroke="var(--ink)"
+                stroke-width="1.5"
+                stroke-linejoin="round"
+              />
+              <polygon points="68,47 84,56 84,74 68,65" fill="var(--ink)" />
+              <polygon points="84,56 100,47 100,65 84,74" fill="var(--acc)" /></svg
+            ><span>Заглушка · img/engine.png</span
+            ><img src="img/engine.png" alt="Скриншот движка" onerror="this.remove()" />
+          </figure>
+          <div>
+            <h3>Собственный 3D-движок</h3>
+            <p>
+              Игровой движок на C++: рендер на Vulkan, сцена на ECS (EnTT), физика Jolt, редактор и отладка на
+              Dear ImGui.
+              <span class="todo">[Что уже работает: модели, освещение, тени, редактор сцены]</span>
+            </p>
+            <p class="stack">C++ · Vulkan · EnTT · Jolt · ImGui</p>
+            <p class="meta">
+              <a href="https://github.com/RenatBogdanov">Код на GitHub</a>
+              <span class="todo">[точная ссылка]</span> ·
+              <span class="todo">[демо или видео, если есть]</span>
+            </p>
+            <details class="case">
+              <summary>Разбор проекта</summary>
+              <dl>
+                <div>
+                  <dt>Ситуация</dt>
+                  <dd>
+                    Готовые движки прячут, как устроен кадр. Хотел разобраться в графике, физике и архитектуре
+                    изнутри и получить свой инструмент для игр.
+                  </dd>
+                </div>
+                <div>
+                  <dt>Задача</dt>
+                  <dd>
+                    Собрать рабочее ядро — рендер, сцена, физика, редактор — с архитектурой, которую легко
+                    расширять.
+                  </dd>
+                </div>
+                <div>
+                  <dt>Что сделал</dt>
+                  <dd>
+                    <ul>
+                      <li>
+                        Построил рендер на Vulkan:
+                        <span class="todo"
+                          >[swapchain, пайплайны, шейдеры, загрузка моделей — что реализовано]</span
+                        >.
+                      </li>
+                      <li>Организовал сцену на ECS (EnTT): данные отдельно от логики.</li>
+                      <li>Подключил физику Jolt и интерфейс отладки на Dear ImGui.</li>
+                      <li><span class="todo">[Трудность и как её решил — один-два пункта]</span></li>
+                    </ul>
+                  </dd>
+                </div>
+                <div>
+                  <dt>Результат</dt>
+                  <dd>
+                    <span class="todo"
+                      >[Что можно показать; число объектов или FPS — только если измеряли]</span
+                    >. Код открыт.
+                  </dd>
+                </div>
+                <div>
+                  <dt>Навыки</dt>
+                  <dd>C++, Vulkan, архитектура ПО, ECS, интеграция библиотек, отладка.</dd>
+                </div>
+              </dl>
+            </details>
+          </div>
+        </article>
+        <article class="proj">
+          <figure class="shot">
+            <svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+              <rect
+                x="52"
+                y="5"
+                width="56"
+                height="90"
+                rx="9"
+                fill="var(--bg)"
+                stroke="var(--ink)"
+                stroke-width="1.5"
+              />
+              <rect x="58" y="15" width="44" height="16" rx="4" fill="var(--acc)" />
+              <rect x="58" y="38" width="11" height="11" rx="2" fill="var(--tint)" />
+              <path
+                d="M74 41H100M74 47H92"
+                stroke="var(--ink)"
+                stroke-opacity=".35"
+                stroke-width="3"
+                stroke-linecap="round"
+              />
+              <rect x="58" y="54" width="11" height="11" rx="2" fill="var(--tint)" />
+              <path
+                d="M74 57H100M74 63H92"
+                stroke="var(--ink)"
+                stroke-opacity=".35"
+                stroke-width="3"
+                stroke-linecap="round"
+              />
+              <rect x="58" y="70" width="11" height="11" rx="2" fill="var(--tint)" />
+              <path
+                d="M74 73H100M74 79H92"
+                stroke="var(--ink)"
+                stroke-opacity=".35"
+                stroke-width="3"
+                stroke-linecap="round"
+              /></svg
+            ><span>Заглушка · img/rss.png</span
+            ><img src="img/rss.png" alt="Скриншот RSS-читалки" onerror="this.remove()" />
+          </figure>
+          <div>
+            <h3>RSS-читалка с рекомендациями</h3>
+            <p>
+              Мобильное приложение, которое поднимает наверх статьи, подходящие читателю: учитывает, что он
+              открывает, дочитывает и пропускает.
+            </p>
+            <p class="stack"><span class="todo">[платформа и стек]</span></p>
+            <p class="meta">
+              <a href="https://github.com/RenatBogdanov">Код на GitHub</a> <span class="todo">[ссылка]</span>
+            </p>
+            <details class="case">
+              <summary>Разбор проекта</summary>
+              <dl>
+                <div>
+                  <dt>Ситуация</dt>
+                  <dd>
+                    В RSS-лентах много материалов, а времени читать всё нет. Хотелось видеть сначала то, что
+                    интересно именно этому человеку.
+                  </dd>
+                </div>
+                <div>
+                  <dt>Задача</dt>
+                  <dd>
+                    Сделать приложение для чтения RSS и алгоритм, который сортирует статьи по интересам
+                    читателя.
+                  </dd>
+                </div>
+                <div>
+                  <dt>Что сделал</dt>
+                  <dd>
+                    <ul>
+                      <li>Сделал приложение: подписки, лента, чтение.</li>
+                      <li>Собирал действия пользователя: открытия, время чтения, пропуски.</li>
+                      <li>
+                        Реализовал ранжирование:
+                        <span class="todo">[как считается рейтинг — темы, источники, ключевые слова]</span>.
+                      </li>
+                    </ul>
+                  </dd>
+                </div>
+                <div>
+                  <dt>Результат</dt>
+                  <dd>
+                    Лента подстраивается под активность читателя.
+                    <span class="todo">[как проверяли и что улучшилось]</span>
+                  </dd>
+                </div>
+                <div>
+                  <dt>Навыки</dt>
+                  <dd>Мобильная разработка, алгоритмы, работа с данными пользователя.</dd>
+                </div>
+              </dl>
+            </details>
+          </div>
+        </article>
+        <article class="proj">
+          <figure class="shot">
+            <svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+              <rect
+                x="8"
+                y="8"
+                width="144"
+                height="84"
+                rx="6"
+                fill="var(--bg)"
+                stroke="var(--ink)"
+                stroke-width="1.5"
+              />
+              <path d="M8 20H152" stroke="var(--ink)" stroke-width="1.5" />
+              <circle cx="16" cy="14" r="2" fill="var(--acc)" />
+              <circle cx="23" cy="14" r="2" fill="var(--ink)" />
+              <rect x="20" y="28" width="72" height="14" rx="7" fill="var(--tint)" />
+              <rect x="68" y="48" width="72" height="14" rx="7" fill="var(--acc)" />
+              <rect x="20" y="68" width="50" height="14" rx="7" fill="var(--tint)" />
+              <path
+                d="M30 35H78"
+                stroke="var(--ink)"
+                stroke-opacity=".4"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+              <path d="M78 55H128" stroke="#fff" stroke-width="2" stroke-linecap="round" /></svg
+            ><span>Заглушка · img/agents.png</span
+            ><img src="img/agents.png" alt="Скриншот агента или бота" onerror="this.remove()" />
+          </figure>
+          <div>
+            <h3>Боты и ИИ-агенты на Python</h3>
+            <p>
+              Боты для социальных сетей и агенты на языковых моделях, которые берут на себя рутину в
+              разработке.
+            </p>
+            <p class="stack">Python · <span class="todo">[библиотеки и API]</span></p>
+            <p class="meta">
+              <a href="https://github.com/RenatBogdanov">Код на GitHub</a> <span class="todo">[ссылка]</span>
+            </p>
+            <details class="case">
+              <summary>Разбор проекта</summary>
+              <dl>
+                <div>
+                  <dt>Ситуация</dt>
+                  <dd>
+                    Рутина в разработке и в соцсетях — проверки, ответы, публикации — отнимает время, которое
+                    лучше тратить на код.
+                  </dd>
+                </div>
+                <div>
+                  <dt>Задача</dt>
+                  <dd>Автоматизировать повторяющиеся задачи ботами и агентами на базе нейросетей.</dd>
+                </div>
+                <div>
+                  <dt>Что сделал</dt>
+                  <dd>
+                    <ul>
+                      <li>Написал ботов для соцсетей: <span class="todo">[какие сети и функции]</span>.</li>
+                      <li>
+                        Собрал агентов на LLM, которые
+                        <span class="todo">[пишут код, ревьюят, ищут ошибки — что именно]</span>.
+                      </li>
+                    </ul>
+                  </dd>
+                </div>
+                <div>
+                  <dt>Результат</dt>
+                  <dd>
+                    <span class="todo"
+                      >[сколько времени экономится или сколько пользователей у бота — только реальные
+                      цифры]</span
+                    >
+                  </dd>
+                </div>
+                <div>
+                  <dt>Навыки</dt>
+                  <dd>Python, работа с API, промпты и агенты, автоматизация.</dd>
+                </div>
+              </dl>
+            </details>
+          </div>
+        </article>
+        <h2 style="margin-top: 24px">Другие работы</h2>
+        <div class="grid">
+          <article class="card">
+            <figure class="shot">
+              <svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+                <rect x="8" y="8" width="144" height="84" rx="6" fill="var(--tint)" />
+                <rect x="20" y="62" width="40" height="6" fill="var(--ink)" />
+                <rect x="92" y="44" width="44" height="6" fill="var(--ink)" />
+                <rect x="8" y="82" width="144" height="10" fill="var(--ink)" />
+                <rect x="34" y="50" width="12" height="12" rx="2" fill="var(--acc)" />
+                <polygon
+                  points="114,26 117,33 124,33 118,38 120,45 114,41 108,45 110,38 104,33 111,33"
+                  fill="var(--bg)"
+                  stroke="var(--ink)"
+                  stroke-width="1.5"
+                  stroke-linejoin="round"
+                /></svg
+              ><span>Заглушка · img/games.png</span
+              ><img src="img/games.png" alt="Скриншот игры" onerror="this.remove()" />
+            </figure>
+            <h3>Игры</h3>
+            <p>
+              Прототипы и игры на Godot, Unity, Ren'Py и Pygame.
+              <a href="https://renboru.itch.io/">Все игры на itch.io</a>
+              <span class="todo">[2–3 лучшие игры с названиями]</span>
+            </p>
+            <p class="stack">Godot · Unity · Ren'Py · Pygame</p>
+          </article>
+          <article class="card">
+            <h3>Нейросети и данные</h3>
+            <p>
+              Обучал нейросетевые модели и подключал их к приложениям, анализировал данные.
+              <span class="todo">[какие задачи и на каких данных]</span>
+            </p>
+            <p class="stack">Python · <span class="todo">[PyTorch / TensorFlow · pandas · NumPy]</span></p>
+          </article>
+          <article class="card">
+            <h3>Сайты</h3>
+            <p>
+              Фронтенд вручную, бэкенд на Python — включая это портфолио.
+              <span class="todo">[ссылки на другие сайты]</span>
+            </p>
+            <p class="stack">HTML · CSS · JavaScript · Python</p>
+          </article>
+          <article class="card">
+            <h3>Учебные работы</h3>
+            <p>Курсовая по ООП и лабораторные по структурам данных на C++, изучение OpenGL.</p>
+            <p class="stack">C++ · ООП · алгоритмы</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="resume" data-title="Резюме" aria-labelledby="t-resume">
+        <h1 class="h2" id="t-resume">Резюме</h1>
+        <div class="who">
+          <figure class="avatar">
+            <svg viewBox="0 0 100 100" aria-hidden="true">
+              <circle cx="50" cy="38" r="16" fill="var(--acc)" />
+              <path d="M16 100C16 72 32 60 50 60S84 72 84 100Z" fill="var(--ink)" /></svg
+            ><img src="img/photo.jpg" alt="Фото: Ренат Богданов" onerror="this.remove()" />
+          </figure>
+          <div>
+            <p class="name">Ренат Богданов</p>
+            <p class="sub">Студент «Программной инженерии», Череповец</p>
+            <div class="btns"><a class="btn main" href="resume.pdf">Скачать резюме (PDF)</a></div>
+          </div>
+        </div>
+        <div class="cols">
+          <div>
+            <h3 style="margin-bottom: 18px">Образование</h3>
+            <div class="item">
+              <b>Череповецкий государственный университет</b
+              ><small>Бакалавриат, «Программная инженерия» · <span class="todo">[курс, годы]</span></small>
+            </div>
+            <h3 style="margin: 36px 0 18px">Курсы</h3>
+            <div class="item">
+              <b><span class="todo">[Название курса]</span></b
+              ><small><span class="todo">[платформа, год]</span></small>
+            </div>
+          </div>
+          <div>
+            <h3 style="margin-bottom: 18px">Опыт</h3>
+            <div class="item">
+              <b>Собственный 3D-движок</b><small>2025 — настоящее время · C++, Vulkan</small>
+            </div>
+            <div class="item">
+              <b>RSS-читалка, боты и агенты, игры</b
+              ><small><span class="todo">[периоды]</span> · личные проекты</small>
+            </div>
+            <div class="item">
+              <b>Учебные проекты ЧГУ</b
+              ><small>Курсовая по ООП, лабораторные по структурам данных, OpenGL</small>
+            </div>
+            <p style="color: var(--mute)">
+              Официального опыта работы пока нет — вместо него проекты с открытым кодом.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contacts" data-title="Контакты" aria-labelledby="t-contacts">
+        <h1 class="h2" id="t-contacts">Контакты</h1>
+        <p class="lead" style="margin-top: 0">
+          Ищу стажировку разработчика C++ или Python, формат:
+          <span class="todo">[удалённо / Череповец / переезд]</span>. Быстрее всего ответ в Telegram.
+        </p>
+        <ul class="links">
+          <li>Telegram <a href="https://t.me/r_bog">t.me/r_bog</a></li>
+          <li>GitHub <a href="https://github.com/RenatBogdanov">github.com/RenatBogdanov</a></li>
+          <li>itch.io <a href="https://renboru.itch.io/">renboru.itch.io</a></li>
+          <li>hh.ru <span class="todo">[публичная ссылка на резюме]</span></li>
+          <li>Почта <span class="todo">[e-mail]</span></li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        © 2026 Ренат Богданов · Сайт написан вручную в Череповце: HTML, CSS, немного шейдеров
+      </div>
+    </footer>
+  </body>
+</html>
