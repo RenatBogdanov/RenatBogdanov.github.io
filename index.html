@@ -34,12 +34,12 @@
         if (t === 'dark') {
           document.documentElement.dataset.theme = 'dark';
           const m = document.querySelector('meta[name="theme-color"]');
-          if (m) m.content = '#101014';
+          if (m) m.content = '#101010';
         }
       })();
     </script>
     <script type="module" crossorigin src="./assets/index-BNWoGnMQ.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DrHeE68x.css?v=10">
+    <link rel="stylesheet" crossorigin href="./assets/index-DrHeE68x.css?v=11">
   </head>
   <body>
     <canvas id="bg" aria-hidden="true"></canvas>
@@ -715,7 +715,7 @@
           tb.onclick = () => {
             const dark = document.documentElement.dataset.theme !== 'dark';
             document.documentElement.dataset.theme = dark ? 'dark' : 'light';
-            if (tc) tc.content = dark ? '#101014' : '#ffffff';
+            if (tc) tc.content = dark ? '#101010' : '#ffffff';
             localStorage.setItem('theme', dark ? 'dark' : 'light');
           };
         }
