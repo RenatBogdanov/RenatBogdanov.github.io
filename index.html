@@ -6,13 +6,13 @@
     <title>Ренат Богданов — разработчик C++ и Python</title>
     <meta
       name="description"
-      content="Портфолио Рената Богданова (4 курс «Программной инженерии»): 3D-движок Renboru Engine на C++ и Vulkan, Android RSS-читалка на Kotlin, устройство на ESP32-C3, Python, Java."
+      content="Портфолио Рената Богданова (4 курс «Программной инженерии»): 3D-движок Renboru Engine на C++ и Vulkan, Android RSS-читалка на Kotlin, устройство на ESP32-C3, проекты на Python, C# и Java."
     />
     <meta name="theme-color" content="#ffffff" />
     <meta property="og:title" content="Ренат Богданов — разработчик C++ и Python" />
     <meta
       property="og:description"
-      content="3D-движок на Vulkan, Android-приложение на Kotlin, 3D-графика на ESP32-C3, боты и утилиты на Python."
+      content="3D-движок на Vulkan, Android-приложение на Kotlin, 3D-графика на ESP32-C3, проекты на Python, C# и Java."
     />
     <meta property="og:type" content="website" />
     <link
@@ -29,7 +29,7 @@
       document.documentElement.className += ' js';
     </script>
     <script type="module" crossorigin src="./assets/index-BNWoGnMQ.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DrHeE68x.css?v=3">
+    <link rel="stylesheet" crossorigin href="./assets/index-DrHeE68x.css?v=5">
   </head>
   <body>
     <canvas id="bg" aria-hidden="true"></canvas>
@@ -56,7 +56,7 @@
       <section id="home" data-title="Главная" aria-labelledby="t-home">
         <div class="hero">
           <div>
-            <h1 id="t-home">Пишу движки, бэкенд и инструменты — от рендера до железа</h1>
+            <h1 id="t-home">Создаю движки, сервисы и софт</h1>
             <p class="lead">
               Разработчик C++ и Python, студент 4 курса «Программной инженерии» (ЧГУ). Графика на Vulkan,
               Android на Kotlin, микроконтроллеры ESP32. Открыт к предложениям на позицию Junior.
@@ -138,8 +138,11 @@
             </dd>
           </div>
           <div>
-            <dt>Мобильная и веб-разработка</dt>
-            <dd>Kotlin (Android, БД и оптимизация), Java (Vaadin, SQLite), HTML, CSS, JavaScript</dd>
+            <dt>Веб, мобильные и десктоп</dt>
+            <dd>
+              Kotlin (Android, БД и оптимизация), C# (ASP.NET, Entity Framework), Java (Vaadin, SQLite),
+              HTML, CSS, JavaScript
+            </dd>
           </div>
           <div>
             <dt>Игры и железо</dt>
@@ -204,35 +207,35 @@
             </p>
             <p class="stack">C++ · Vulkan · EnTT · Jolt · Dear ImGui</p>
             <p class="meta">Закрытый репозиторий (пока не выложен в открытый доступ)</p>
-            <details class="case">
-              <summary>Технические детали</summary>
-              <dl>
-                <div>
-                  <dt>Рендер и шейдеры</dt>
-                  <dd>
-                    Собственный пайплайн на Vulkan с нуля: загрузка 3D-моделей, процедурный террейн по шуму,
-                    многослойный шейдер травы (fur-материал), освещение, туман, постобработка bloom и
-                    отсечение невидимых объектов (culling).
-                  </dd>
-                </div>
-                <div>
-                  <dt>Оптимизация</dt>
-                  <dd>
-                    Реализована массовая симуляция и рендеринг роя процедурных сущностей — сцена выдерживает
-                    до 10 000 объектов одновременно на стабильных 144 FPS.
-                  </dd>
-                </div>
-                <div>
-                  <dt>Редактор и физика</dt>
-                  <dd>
-                    Архитектура сцены на ECS (EnTT), интеграция физики Jolt, интерфейс на Dear ImGui:
-                    иерархия объектов, инспектор компонентов, гизмо трансформации и профилирование кадра (на
-                    снимке: 124 FPS / 8.08 мс, 18 draw calls на RTX 3050 Laptop GPU).
-                  </dd>
-                </div>
-              </dl>
-            </details>
           </div>
+          <details class="case">
+            <summary>Технические детали</summary>
+            <dl>
+              <div>
+                <dt>Рендер и шейдеры</dt>
+                <dd>
+                  Собственный пайплайн на Vulkan с нуля: загрузка 3D-моделей, процедурный террейн по шуму,
+                  многослойный шейдер травы (fur-материал), освещение, туман, постобработка bloom и
+                  отсечение невидимых объектов (culling).
+                </dd>
+              </div>
+              <div>
+                <dt>Оптимизация</dt>
+                <dd>
+                  Реализована массовая симуляция и рендеринг роя процедурных сущностей — сцена выдерживает
+                  до 10 000 объектов одновременно на стабильных 144 FPS.
+                </dd>
+              </div>
+              <div>
+                <dt>Редактор и физика</dt>
+                <dd>
+                  Архитектура сцены на ECS (EnTT), интеграция физики Jolt, интерфейс на Dear ImGui:
+                  иерархия объектов, инспектор компонентов, гизмо трансформации и профилирование кадра (на
+                  снимке: 124 FPS / 8.08 мс, 18 draw calls на RTX 3050 Laptop GPU).
+                </dd>
+              </div>
+            </dl>
+          </details>
         </article>
 
         <article class="proj">
@@ -262,6 +265,12 @@
                 onload="this.closest('.shot').classList.add('loaded')"
                 onerror="this.remove()"
               />
+              <img
+                src="img/rss3.jpg"
+                alt="RSS-читалка — третий экран приложения"
+                onload="this.closest('.shot').classList.add('loaded')"
+                onerror="this.remove()"
+              />
             </div>
           </figure>
           <div>
@@ -274,30 +283,30 @@
             <p class="meta">
               <a href="https://www.rustore.ru/catalog/app/com.example.rss_chsu">Скачать в RuStore</a>
             </p>
-            <details class="case">
-              <summary>Технические детали</summary>
-              <dl>
-                <div>
-                  <dt>Рекомендации</dt>
-                  <dd>
-                    Ранжирование статей во вкладке «Для вас» на базе алгоритма TF-IDF и истории действий
-                    пользователя: учитываются открытия, дочитывания и пропуски материалов.
-                  </dd>
-                </div>
-                <div>
-                  <dt>Производительность</dt>
-                  <dd>
-                    Спроектировал и оптимизировал локальную базу данных и запросы к ней так, чтобы прокрутка
-                    больших лент и переключение вкладок стабильно держали 120 Гц без фризов.
-                  </dd>
-                </div>
-                <div>
-                  <dt>Результат</dt>
-                  <dd>Рабочий релиз приложения опубликован и доступен в RuStore.</dd>
-                </div>
-              </dl>
-            </details>
           </div>
+          <details class="case">
+            <summary>Технические детали</summary>
+            <dl>
+              <div>
+                <dt>Рекомендации</dt>
+                <dd>
+                  Ранжирование статей во вкладке «Для вас» на базе алгоритма TF-IDF и истории действий
+                  пользователя: учитываются открытия, дочитывания и пропуски материалов.
+                </dd>
+              </div>
+              <div>
+                <dt>Производительность</dt>
+                <dd>
+                  Спроектировал и оптимизировал локальную базу данных и запросы к ней так, чтобы прокрутка
+                  больших лент и переключение вкладок стабильно держали 120 Гц без фризов.
+                </dd>
+              </div>
+              <div>
+                <dt>Результат</dt>
+                <dd>Рабочий релиз приложения опубликован и доступен в RuStore.</dd>
+              </div>
+            </dl>
+          </details>
         </article>
 
         <article class="proj">
@@ -335,34 +344,34 @@
             <p class="meta">
               <a href="https://github.com/RenatBogdanov/ESP32-C3-Stopwatch">Код и схема на GitHub</a>
             </p>
-            <details class="case">
-              <summary>Технические детали</summary>
-              <dl>
-                <div>
-                  <dt>3D без библиотек</dt>
-                  <dd>
-                    В режиме анимации (~30 FPS) с нуля написана 3D-проекция звёздного поля и каркасной модели
-                    корабля: повороты по осям X/Y/Z через sin/cos и перспективное проецирование вершин и
-                    рёбер в 2D-буфер дисплея.
-                  </dd>
-                </div>
-                <div>
-                  <dt>Железо и ввод</dt>
-                  <dd>
-                    Шина I²C на 400 кГц для OLED (U8g2), трёхпроводной интерфейс RTC DS1302 (ThreeWire), две
-                    кнопки с программным антидребезгом (30 мс) и машиной состояний режимов.
-                  </dd>
-                </div>
-                <div>
-                  <dt>Функциональность</dt>
-                  <dd>
-                    Секундомер с точностью до сотых секунды (старт/пауза/сброс), экран времени и даты из RTC,
-                    документация и схема подключения открыты в репозитории.
-                  </dd>
-                </div>
-              </dl>
-            </details>
           </div>
+          <details class="case">
+            <summary>Технические детали</summary>
+            <dl>
+              <div>
+                <dt>3D без библиотек</dt>
+                <dd>
+                  В режиме анимации (~30 FPS) с нуля написана 3D-проекция звёздного поля и каркасной модели
+                  корабля: повороты по ом X/Y/Z через sin/cos и перспективное проецирование вершин и
+                  рёбер в 2D-буфер дисплея.
+                </dd>
+              </div>
+              <div>
+                <dt>Железо и ввод</dt>
+                <dd>
+                  Шина I²C на 400 кГц для OLED (U8g2), трёхпроводной интерфейс RTC DS1302 (ThreeWire), две
+                  кнопки с программным антидребезгом (30 мс) и машиной состояний режимов.
+                </dd>
+              </div>
+              <div>
+                <dt>Функциональность</dt>
+                <dd>
+                  Секундомер с точностью до сотых секунды (старт/пауза/сброс), экран времени и даты из RTC,
+                  документация и схема подключения открыты в репозитории.
+                </dd>
+              </div>
+            </dl>
+          </details>
         </article>
 
         <h2 style="margin-top: 24px">Другие работы</h2>
@@ -416,6 +425,36 @@
             <p class="stack">Java · Vaadin · SQLite</p>
           </article>
           <article class="card">
+            <figure class="shot">
+              <svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+                <rect
+                  x="8"
+                  y="8"
+                  width="144"
+                  height="84"
+                  rx="6"
+                  fill="var(--bg)"
+                  stroke="var(--ink)"
+                  stroke-width="1.5"
+                />
+                <rect x="16" y="18" width="128" height="64" rx="4" fill="var(--tint)" /></svg
+              ><span>Заглушка · img/wallpaper.png</span
+              ><img
+                src="img/wallpaper.png"
+                alt="Скриншот приложения «Рулон обоев»"
+                onload="this.closest('.shot').classList.add('loaded')"
+                onerror="this.remove()"
+              />
+            </figure>
+            <h3>Рулон обоев</h3>
+            <p>
+              Программа для установки обоев на рабочий стол Windows из заранее заготовленных коллекций —
+              учебный аналог Wallpaper Engine.
+              <a href="https://github.com/RenatBogdanov/CSharpWallpaper">Код на GitHub</a>.
+            </p>
+            <p class="stack">C# · ASP.NET · Entity Framework · SQLite</p>
+          </article>
+          <article class="card">
             <h3>Боты, LLM и утилиты на Python</h3>
             <p>
               Боты с интеграцией языковых моделей по открытым API: поиск информации в сети, адаптация
@@ -453,7 +492,12 @@
             <svg viewBox="0 0 100 100" aria-hidden="true">
               <circle cx="50" cy="38" r="16" fill="var(--acc)" />
               <path d="M16 100C16 72 32 60 50 60S84 72 84 100Z" fill="var(--ink)" /></svg
-            ><img src="img/photo.jpg" alt="Фото: Ренат Богданов" onerror="this.remove()" />
+            ><img
+              src="img/photo.jpg"
+              alt="Фото: Ренат Богданов"
+              onload="this.closest('.avatar').classList.add('loaded')"
+              onerror="this.remove()"
+            />
           </figure>
           <div>
             <p class="name">Ренат Богданов</p>
@@ -489,10 +533,10 @@
               ><small>Личные проекты с релизами и открытым кодом · Kotlin, C++, Godot / Unity</small>
             </div>
             <div class="item">
-              <b>Проекты ЧГУ и диплом</b
+              <b>Проекты ЧГУ, диплом и пет-проекты</b
               ><small
                 >Диплом по автоматизации дробильного комплекса (Astra.IDE, EasyBuilder), веб-приложение
-                на Java + Vaadin + SQLite, работы на C++ и OpenGL</small
+                на Java + Vaadin + SQLite, «Рулон обоев» на C# + ASP.NET + EF, работы на C++ и OpenGL</small
               >
             </div>
             <p style="color: var(--mute)">
@@ -530,8 +574,8 @@
     </dialog>
     <script>
       (() => {
-        document.querySelectorAll('.shot img').forEach((i) => {
-          if (i.complete && i.naturalWidth > 0) i.closest('.shot').classList.add('loaded');
+        document.querySelectorAll('.shot img,.avatar img').forEach((i) => {
+          if (i.complete && i.naturalWidth > 0) i.closest('.shot,.avatar').classList.add('loaded');
         });
         const lb = document.getElementById('lb'),
           img = document.getElementById('lb-img'),
