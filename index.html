@@ -12,7 +12,7 @@
     <meta property="og:title" content="Ренат Богданов — разработчик C++, Python и .NET" />
     <meta
       property="og:description"
-      content="Приложения, веб-сервисы, 3D-графика, игры и программы под микроконтроллеры — от идеи до рабочего результата."
+      content="3D-движок на Vulkan, Android-приложение в RuStore, игра в VK Play и устройство на ESP32. Портфолио разработчика C++, Python и .NET."
     />
     <meta property="og:type" content="website" />
     <link
@@ -38,8 +38,8 @@
         }
       })();
     </script>
-    <script type="module" crossorigin src="./assets/index-BNWoGnMQ.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DrHeE68x.css?v=11">
+    <script type="module" crossorigin src="./assets/index-BNWoGnMQ.js?v=2"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DrHeE68x.css?v=13">
   </head>
   <body>
     <canvas id="bg" aria-hidden="true"></canvas>
@@ -93,14 +93,13 @@
       <section id="home" data-title="Главная" aria-labelledby="t-home">
         <div class="hero">
           <div>
-            <h1 id="t-home">Создаю движки, сервисы и приложения</h1>
+            <h1 id="t-home">Пишу 3D-движок, мобильные приложения и сервисы</h1>
             <p class="lead">
-              Пишу на C++, Python, C# (.NET) и Kotlin. Делаю приложения, веб-сервисы, игры и программы под
-              железо — от идеи до рабочего результата.
+              Разработчик C++, Python и C# (.NET), студент 4 курса. Написал 3D-движок на Vulkan, выпустил Android-приложение в RuStore и игру в VK Play.
             </p>
             <div class="btns">
               <a class="btn main" href="#projects">Смотреть проекты</a
-              ><a class="btn" href="https://t.me/r_bog">Написать в Telegram</a>
+              ><a class="btn" href="https://t.me/r_bog" target="_blank" rel="noopener noreferrer">Написать в Telegram</a>
             </div>
           </div>
           <div class="toy">
@@ -148,15 +147,15 @@
         <div class="grid3">
           <a class="feat" href="#projects"
             ><h3>Renboru Engine</h3>
-            <p>Собственный 3D-движок: графика, физика и встроенный редактор сцен — написано с нуля.</p>
+            <p>Свой 3D-движок на Vulkan: рендер, физика Jolt и редактор сцен. 144 FPS при 10 000 объектов.</p>
             <div class="stack"><span>C++</span><span>Vulkan</span><span>EnTT</span><span>Jolt</span></div></a
           ><a class="feat" href="#projects"
             ><h3>RSS-читалка</h3>
-            <p>Android-приложение в RuStore, которое само подбирает новости под интересы читателя.</p>
+            <p>Android-приложение в RuStore с лентой «Для вас»: подбирает новости под интересы читателя.</p>
             <div class="stack"><span>Kotlin</span><span>Android</span><span>TF-IDF</span></div></a
           ><a class="feat" href="#projects"
             ><h3>Часы и 3D на ESP32-C3</h3>
-            <p>Гаджет в самодельном корпусе: точные часы, секундомер и плавная 3D-сцена на мини-экране.</p>
+            <p>Гаджет в самодельном корпусе: часы, секундомер с точностью до сотых и 3D-заставка (~30 FPS) на OLED-экране.</p>
             <div class="stack"><span>C++</span><span>Arduino</span><span>ESP32-C3</span></div></a
           >
         </div>
@@ -183,7 +182,7 @@
           </div>
           <div>
             <dt>Игры и электроника</dt>
-            <dd>Godot, Unity (C#), Ren'Py, Pygame; микроконтроллеры ESP32-C3</dd>
+            <dd>Godot, Unity (C#), Ren'Py, Pygame, микроконтроллеры ESP32-C3</dd>
           </div>
           <div>
             <dt>Базы и инструменты</dt>
@@ -191,13 +190,12 @@
           </div>
           <div>
             <dt>Промышленная автоматизация</dt>
-            <dd>Astra.IDE (Codesys), EasyBuilder, ПТК «СУРА», TIA Portal 16</dd>
+            <dd>Astra.IDE (CODESYS), EasyBuilder, ПТК «СУРА», TIA Portal 16</dd>
           </div>
         </dl>
         <div class="now">
           <p>
-            <b>Сейчас:</b> развиваю свой 3D-движок, заканчиваю диплом и открыт к новым проектам и
-            предложениям в команду.
+            <b>Сейчас:</b> развиваю свой 3D-движок, заканчиваю диплом и открыт к новым проектам и приглашениям в команду.
           </p>
         </div>
       </section>
@@ -205,8 +203,8 @@
       <section id="projects" data-title="Проекты" aria-labelledby="t-projects">
         <h1 class="h2" id="t-projects">Проекты</h1>
         <p class="lead" style="margin-top: 0">
-          Главные разработки и другие работы. Нажмите на любой скриншот, чтобы посмотреть крупно. Код — на
-          <a href="https://github.com/RenatBogdanov">GitHub</a>.
+          Главные разработки и другие работы. Нажмите на любой скриншот, чтобы увеличить. Код — на
+          <a href="https://github.com/RenatBogdanov" target="_blank" rel="noopener noreferrer">GitHub</a>.
         </p>
 
         <article class="proj">
@@ -237,13 +235,12 @@
           <div>
             <h3>Renboru Engine — собственный 3D-движок</h3>
             <p>
-              Игровой движок на C++ со своей графикой на Vulkan: освещение, туман, многослойная трава и
-              свечение. Внутри — встроенный редактор сцен, физика и оптимизация под тысячи объектов в кадре.
+              Игровой движок на C++ с рендером на Vulkan: освещение, туман, многослойная трава, bloom. Есть редактор сцен и физика; симуляция роя из 10 000 объектов идёт на 144 FPS.
             </p>
             <div class="stack">
               <span>C++</span><span>Vulkan</span><span>EnTT</span><span>Jolt</span><span>Dear ImGui</span>
             </div>
-            <p class="meta">Закрытый репозиторий (пока не выложен в открытый доступ)</p>
+            <p class="meta">Репозиторий пока закрыт — код могу показать по запросу.</p>
           </div>
           <details class="case">
             <summary>Технические детали</summary>
@@ -258,15 +255,13 @@
               <div>
                 <dt>Оптимизация</dt>
                 <dd>
-                  Массовая симуляция роя объектов — движок стабильно держит 144 FPS при 10 000 сущностей
-                  одновременно.
+                  Симуляция роя из 10 000 сущностей идёт со скоростью 144 FPS.
                 </dd>
               </div>
               <div>
                 <dt>Редактор и физика</dt>
                 <dd>
-                  Архитектура на ECS (EnTT), физика Jolt и интерфейс на Dear ImGui: дерево сцены, инспектор
-                  и управление позицией (124 FPS / 8.08 мс на RTX 3050 Laptop).
+                  Архитектура на EnTT (ECS), физика Jolt, интерфейс на Dear ImGui: дерево сцены, инспектор, управление позицией объектов. Замер в редакторе: 124 FPS (8,08 мс на кадр) на RTX 3050 Laptop.
                 </dd>
               </div>
             </dl>
@@ -274,52 +269,27 @@
         </article>
 
         <article class="proj">
-          <figure class="shot">
+          <figure class="shot contain">
             <svg viewBox="0 0 160 100" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
-              <rect
-                x="52"
-                y="5"
-                width="56"
-                height="90"
-                rx="9"
-                fill="var(--bg)"
-                stroke="var(--ink)"
-                stroke-width="1.5"
-              /></svg
-            ><span>Заглушка · img/rss.jpg</span>
-            <div class="screens">
-              <img
-                src="img/rss.jpg"
-                alt="RSS-читалка — главная лента новостей"
-                onload="this.closest('.shot').classList.add('loaded')"
-                onerror="this.remove()"
-              />
-              <img
-                src="img/rss2.jpg"
-                alt="RSS-читалка — второй экран приложения"
-                onload="this.closest('.shot').classList.add('loaded')"
-                onerror="this.remove()"
-              />
-              <img
-                src="img/rss3.jpg"
-                alt="RSS-читалка — третий экран приложения"
-                onload="this.closest('.shot').classList.add('loaded')"
-                onerror="this.remove()"
-              />
-            </div>
+              <rect x="52" y="5" width="56" height="90" rx="9" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.5" /></svg
+            ><span>Заглушка · img/rss-all.webp</span
+            ><img
+              src="img/rss-all.webp"
+              alt="RSS-читалка — три экрана приложения: лента новостей, каталог источников и подписки"
+              onload="this.closest('.shot').classList.add('loaded')"
+              onerror="this.remove()"
+            />
           </figure>
           <div>
             <h3>RSS-читалка с умной лентой</h3>
             <p>
-              Android-приложение для чтения новостей и блогов без рекламы. Лента «Для вас» сама
-              подстраивается под человека — поднимает интересные темы и убирает лишнее. Я отвечал за
-              внутреннюю логику, базу данных и алгоритм рекомендаций.
+              Android-приложение для чтения новостей и блогов без рекламы. Лента «Для вас» подстраивается под читателя: поднимает интересные темы и убирает лишнее. Моя часть: логика приложения, база данных и алгоритм рекомендаций.
             </p>
             <div class="stack">
               <span>Kotlin</span><span>Android</span><span>TF-IDF</span><span>SQLite</span>
             </div>
             <p class="meta">
-              <a href="https://www.rustore.ru/catalog/app/com.example.rss_chsu">Скачать в RuStore</a>
+              <a href="https://www.rustore.ru/catalog/app/com.example.rss_chsu" target="_blank" rel="noopener noreferrer">Скачать в RuStore</a>
             </p>
           </div>
           <details class="case">
@@ -328,8 +298,7 @@
               <div>
                 <dt>Умная лента</dt>
                 <dd>
-                  Сортировка статей алгоритмом TF-IDF по реальным действиям: что человек открывает,
-                  дочитывает или пролистывает.
+                  Статьи ранжируются алгоритмом TF-IDF по поведению читателя: что он открывает, дочитывает или пролистывает.
                 </dd>
               </div>
               <div>
@@ -341,7 +310,7 @@
               </div>
               <div>
                 <dt>Релиз</dt>
-                <dd>Готовое приложение опубликовано и доступно пользователям в RuStore.</dd>
+                <dd>Приложение опубликовано в RuStore.</dd>
               </div>
             </dl>
           </details>
@@ -374,15 +343,13 @@
           <div>
             <h3>Часы, секундомер и 3D-сцена на ESP32-C3</h3>
             <p>
-              Небольшой гаджет в самодельном корпусе с чёрно-белым экраном и точным ходом времени. Умеет
-              работать как секундомер, показывать дату и время, а в режиме заставки рисует 3D-полёт среди
-              звёзд.
+              Небольшой гаджет в самодельном корпусе с чёрно-белым OLED-экраном и модулем часов реального времени. Работает как секундомер, показывает дату и время, а в режиме заставки рисует 3D-полёт среди звёзд.
             </p>
             <div class="stack">
               <span>C++</span><span>Arduino</span><span>ESP32-C3</span><span>U8g2</span><span>RTC DS1302</span>
             </div>
             <p class="meta">
-              <a href="https://github.com/RenatBogdanov/ESP32-C3-Stopwatch">Код и схема на GitHub</a>
+              <a href="https://github.com/RenatBogdanov/ESP32-C3-Stopwatch" target="_blank" rel="noopener noreferrer">Код и схема на GitHub</a>
             </p>
           </div>
           <details class="case">
@@ -461,14 +428,10 @@
             <div>
               <h3>renbo.ru — сайт статей и визуальный редактор</h3>
               <p>
-                Свой сайт на хостинге Timeweb, с которого и пошло название Renboru. Начинался как страница с
-                музыкой и портфолио, а вырос в блог с базой MySQL, REST API и отдельным конструктором
-                <strong>Blocky Article Editor</strong> для сборки статей и настройки SEO. Заодно сам
-                настраивал SSL-сертификаты, поддомены (включая игровой сервер для друзей) и подключал
-                рекламу Яндекса.
+                Свой сайт на хостинге Timeweb, с которого и пошло название Renboru. Начинался как страница с музыкой и портфолио, вырос в блог с MySQL и REST API и отдельным конструктором <strong>Blocky Article Editor</strong> для сборки статей и SEO. Сам настраивал SSL, поддомены (включая игровой сервер для друзей) и рекламу Яндекса.
               </p>
               <p class="meta">
-                <a href="https://github.com/RenatBogdanov/renboru-main-page">Код основной страницы на GitHub</a>
+                <a href="https://github.com/RenatBogdanov/renboru-main-page" target="_blank" rel="noopener noreferrer">Код основной страницы на GitHub</a>
               </p>
               <div class="stack">
                 <span>HTML / CSS / JS</span><span>REST API</span><span>MySQL</span><span>SEO · JSON-LD</span><span>DNS · SSL</span><span>РСЯ</span>
@@ -501,7 +464,9 @@
             <p>
               Программа для Windows, которая ставит обои на рабочий стол из готовых коллекций — лёгкий
               учебный аналог Wallpaper Engine.
-              <a href="https://github.com/RenatBogdanov/CSharpWallpaper">Код на GitHub</a>.
+            </p>
+            <p class="meta">
+              <a href="https://github.com/RenatBogdanov/CSharpWallpaper" target="_blank" rel="noopener noreferrer">Код на GitHub</a>
             </p>
             <div class="stack">
               <span>C#</span><span>.NET</span><span>ASP.NET</span><span>Entity Framework</span><span>SQLite</span>
@@ -530,7 +495,7 @@
             </figure>
             <h3>Учёт склада и продаж (курсовая)</h3>
             <p>
-              Веб-система для магазина офисной мебели: наглядная аналитика выручки и остатков, каталог
+              Веб-система для магазина офисной мебели: аналитика выручки и остатков, каталог
               товаров, оформление продаж и справочники поставщиков.
             </p>
             <div class="stack"><span>Java</span><span>Vaadin</span><span>SQLite</span></div>
@@ -549,9 +514,9 @@
             </figure>
             <h3>Игры</h3>
             <p>
-              Выпустил аркаду <a href="https://vkplay.ru/play/game/bugbounty-50301/">BugBounty в VK Play</a>.
-              Остальные прототипы и небольшие игры выкладываю на
-              <a href="https://renboru.itch.io/">itch.io</a>.
+              Выпустил аркаду <a href="https://vkplay.ru/play/game/bugbounty-50301/" target="_blank" rel="noopener noreferrer">BugBounty в VK Play</a>.
+              Новые прототипы и небольшие игры буду выкладывать на
+              <a href="https://renboru.itch.io/" target="_blank" rel="noopener noreferrer">itch.io</a>.
             </p>
             <div class="stack">
               <span>Godot</span><span>Unity</span><span>Ren'Py</span><span>Pygame</span>
@@ -560,9 +525,7 @@
           <article class="card">
             <h3>Боты, нейросети и утилиты</h3>
             <p>
-              Делал ботов с нейросетями: умеют искать информацию в интернете, запоминать факты из диалога,
-              менять характер и находить картинки. А ещё — парсеры сайтов, выгрузку текстов с читалкой и
-              скрипт раскладки PDF под печать брошюрой.
+              Делал ботов с нейросетями, которые умеют искать информацию в интернете, запоминать факты из диалога, менять характер и находить картинки. Также разрабатывал парсеры сайтов, выгрузку текстов с читалкой и скрипт раскладки PDF под печать брошюрой.
             </p>
             <div class="stack">
               <span>Python</span><span>LLM API</span><span>Tkinter</span><span>Парсинг</span><span>PDF</span>
@@ -572,7 +535,7 @@
             <h3>Учебные работы и алгоритмы</h3>
             <p>
               Курсовая по ООП и лабораторные по структурам данных на C++, много лабораторных на C# и .NET,
-              первые эксперименты с OpenGL, а для тонуса — задачки на Codewars и LeetCode.
+              первые эксперименты с OpenGL и задачи на Codewars и LeetCode.
             </p>
             <div class="stack">
               <span>C++</span><span>C# / .NET</span><span>ООП</span><span>Структуры данных</span><span>OpenGL</span>
@@ -582,11 +545,11 @@
             <h3>Промышленная автоматизация</h3>
             <p>
               Дипломный проект — программа управления дробильным комплексом для контроллеров Regul. До
-              этого делал систему для электрофильтра (начинал на ПТК «СУРА», позже перешёл на TIA Portal).
-              Сейчас фокусируюсь на обычной разработке, но работа с оборудованием дала хорошую школу.
+              этого делал систему для электрофильтра — начинал на ПТК «СУРА», позже перешёл на TIA Portal.
+              Сейчас фокусируюсь на разработке ПО, а опыт с оборудованием помогает понимать, как программа работает с железом.
             </p>
             <div class="stack">
-              <span>Astra.IDE</span><span>Codesys</span><span>EasyBuilder</span><span>ПТК «СУРА»</span><span>TIA Portal 16</span>
+              <span>Astra.IDE</span><span>CODESYS</span><span>EasyBuilder</span><span>ПТК «СУРА»</span><span>TIA Portal 16</span>
             </div>
           </article>
         </div>
@@ -608,8 +571,8 @@
           </figure>
           <div>
             <p class="name">Ренат Богданов</p>
-            <p class="sub">Разработчик C++, Python и .NET · 4 курс ЧГУ (выпуск 2027)</p>
-            <div class="btns"><a class="btn main" href="resume.pdf">Скачать резюме (PDF)</a></div>
+            <p class="sub">Разработчик C++, Python и .NET <span class="sep" aria-hidden="true">•</span> 4 курс ЧГУ (выпуск 2027)</p>
+            <div class="btns"><a class="btn main" href="resume.pdf" target="_blank" rel="noopener noreferrer">Скачать резюме (PDF)</a></div>
           </div>
         </div>
         <div class="cols">
@@ -617,26 +580,31 @@
             <h3 style="margin-bottom: 18px">Образование</h3>
             <div class="item">
               <b>Череповецкий государственный университет</b
-              ><small>«Программная инженерия» · 4 курс, выпуск в 2027 году</small>
+              ><small>«Программная инженерия» <span class="sep" aria-hidden="true">•</span> 4 курс, выпуск в 2027 году</small>
             </div>
             <h3 style="margin: 36px 0 18px">Практика и активность</h3>
             <div class="item">
-              <b>Хакатон от Т2</b><small>Участие в командном хакатоне идей проектов</small>
+              <b>Хакатон от Т2</b><small>Участвовал в командном хакатоне: придумывали бизнес-кейс</small>
             </div>
             <div class="item">
               <b>Алгоритмы и ИБ</b
               ><small>Задачи на Codewars и LeetCode; изучаю TryHackMe</small>
             </div>
             <div class="item">
-              <b>Сертификаты с отличием (Stepik)</b
-              ><small>Python, введение в Linux, безопасность в интернете</small>
+              <b>Онлайн-курсы (Stepik)</b>
+              <ul class="certs">
+                <li><a href="https://stepik.org/cert/1437928" target="_blank" rel="noopener noreferrer">Программирование на Python</a> — 91%</li>
+                <li><a href="https://stepik.org/cert/2983091" target="_blank" rel="noopener noreferrer">Введение в Linux</a> — 93%</li>
+                <li><a href="https://stepik.org/cert/2247529" target="_blank" rel="noopener noreferrer">Безопасность в интернете</a> — 100%</li>
+                <li>Введение в параллельное программирование (OpenMP и MPI) — 100%, 92 из 92 баллов</li>
+              </ul>
             </div>
           </div>
           <div>
             <h3 style="margin-bottom: 18px">Проектный опыт</h3>
             <div class="item">
               <b>Renboru Engine (собственный 3D-движок)</b
-              ><small>2025 — н. в. · C++, Vulkan, физика и редактор сцен</small>
+              ><small>2025 — н. в. <span class="sep" aria-hidden="true">•</span> C++, Vulkan, физика и редактор сцен</small>
             </div>
             <div class="item">
               <b>Личные проекты с релизами</b
@@ -649,10 +617,6 @@
                 и лабы на C# / .NET, работы на C++</small
               >
             </div>
-            <p style="color: var(--mute)">
-              В штате IT-компании пока не работал — весь опыт наработан в реальных личных, командных и
-              учебных проектах.
-            </p>
           </div>
         </div>
       </section>
@@ -664,21 +628,22 @@
           <div>
             <h3 style="margin-bottom: 14px">Для связи</h3>
             <ul class="links">
-              <li>Telegram <a href="https://t.me/r_bog">t.me/r_bog</a></li>
-              <li>VK <a href="https://vk.ru/bogdanov_renat">vk.ru/bogdanov_renat</a></li>
+              <li>Telegram <a href="https://t.me/r_bog" target="_blank" rel="noopener noreferrer">t.me/r_bog</a></li>
+              <li>VK <a href="https://vk.ru/bogdanov_renat" target="_blank" rel="noopener noreferrer">vk.ru/bogdanov_renat</a></li>
               <li>Почта <a href="mailto:ren.bogdanov@gmail.com">ren.bogdanov@gmail.com</a></li>
+              <li>Резюме <a href="resume.pdf" target="_blank" rel="noopener noreferrer">Скачать PDF</a></li>
             </ul>
           </div>
           <div>
             <h3 style="margin-bottom: 14px">Код и релизы</h3>
             <ul class="links">
-              <li>GitHub <a href="https://github.com/RenatBogdanov">github.com/RenatBogdanov</a></li>
+              <li>GitHub <a href="https://github.com/RenatBogdanov" target="_blank" rel="noopener noreferrer">github.com/RenatBogdanov</a></li>
               <li>
                 RuStore
-                <a href="https://www.rustore.ru/catalog/app/com.example.rss_chsu">RSS-читалка</a>
+                <a href="https://www.rustore.ru/catalog/app/com.example.rss_chsu" target="_blank" rel="noopener noreferrer">RSS-читалка</a>
               </li>
-              <li>VK Play <a href="https://vkplay.ru/play/game/bugbounty-50301/">BugBounty</a></li>
-              <li>itch.io <a href="https://renboru.itch.io/">renboru.itch.io</a></li>
+              <li>VK Play <a href="https://vkplay.ru/play/game/bugbounty-50301/" target="_blank" rel="noopener noreferrer">BugBounty</a></li>
+              <li>itch.io <a href="https://renboru.itch.io/" target="_blank" rel="noopener noreferrer">renboru.itch.io</a></li>
             </ul>
           </div>
         </div>
@@ -713,20 +678,120 @@
         }
         const lb = document.getElementById('lb'),
           img = document.getElementById('lb-img'),
-          cap = document.getElementById('lb-cap');
+          cap = document.getElementById('lb-cap'),
+          root = document.documentElement;
         if (!lb || !lb.showModal) return;
+        let sc = 1,
+          tx = 0,
+          ty = 0,
+          pd = 0,
+          ps = 1,
+          lastTap = null,
+          down = null;
+        const pts = new Map(),
+          apply = () => {
+            img.style.transform = sc === 1 ? '' : `translate(${tx}px,${ty}px) scale(${sc})`;
+            img.classList.toggle('zoomed', sc > 1);
+          },
+          clampPan = () => {
+            if (sc <= 1) {
+              tx = ty = 0;
+              return;
+            }
+            const mx = (img.offsetWidth * (sc - 1)) / 2,
+              my = (img.offsetHeight * (sc - 1)) / 2;
+            tx = Math.max(-mx, Math.min(mx, tx));
+            ty = Math.max(-my, Math.min(my, ty));
+          },
+          setScale = (n, x, y) => {
+            n = Math.max(1, Math.min(5, n));
+            const k = n / sc,
+              r = img.getBoundingClientRect();
+            tx += (x - (r.left + r.width / 2)) * (1 - k);
+            ty += (y - (r.top + r.height / 2)) * (1 - k);
+            sc = n;
+            clampPan();
+            apply();
+          },
+          reset = () => {
+            sc = 1;
+            tx = ty = 0;
+            pts.clear();
+            apply();
+          };
         document.querySelector('main').addEventListener('click', (e) => {
           const t = e.target.closest('.shot img');
           if (!t) return;
-          img.src = t.currentSrc || t.src;
+          reset();
+          img.removeAttribute('src');
           img.alt = t.alt;
           cap.textContent = t.alt || '';
-          lb.showModal();
+          img.src = t.currentSrc || t.src;
+          const show = () => {
+            if (lb.open) return;
+            root.classList.add('lb-open');
+            lb.showModal();
+          };
+          (img.decode ? img.decode() : Promise.reject()).then(show, show);
+        });
+        lb.addEventListener('close', () => {
+          root.classList.remove('lb-open');
+          img.removeAttribute('src');
+          reset();
         });
         lb.querySelector('.lb-x').onclick = () => lb.close();
         lb.addEventListener('click', (e) => {
           if (e.target === lb) lb.close();
         });
+        img.addEventListener(
+          'wheel',
+          (e) => {
+            e.preventDefault();
+            setScale(sc * Math.exp(-e.deltaY * 0.0015), e.clientX, e.clientY);
+          },
+          { passive: false }
+        );
+        img.addEventListener('pointerdown', (e) => {
+          pts.set(e.pointerId, { x: e.clientX, y: e.clientY });
+          img.setPointerCapture(e.pointerId);
+          if (pts.size === 1) down = { x: e.clientX, y: e.clientY, t: Date.now(), moved: false };
+          if (pts.size === 2) {
+            const [a, b] = [...pts.values()];
+            pd = Math.hypot(a.x - b.x, a.y - b.y) || 1;
+            ps = sc;
+            down = null;
+          }
+        });
+        img.addEventListener('pointermove', (e) => {
+          const p = pts.get(e.pointerId);
+          if (!p) return;
+          const ox = p.x,
+            oy = p.y;
+          p.x = e.clientX;
+          p.y = e.clientY;
+          if (down && Math.hypot(e.clientX - down.x, e.clientY - down.y) > 8) down.moved = true;
+          if (pts.size === 2) {
+            const [a, b] = [...pts.values()];
+            setScale((ps * Math.hypot(a.x - b.x, a.y - b.y)) / pd, (a.x + b.x) / 2, (a.y + b.y) / 2);
+          } else if (sc > 1) {
+            tx += e.clientX - ox;
+            ty += e.clientY - oy;
+            clampPan();
+            apply();
+          }
+        });
+        const up = (e) => {
+          if (!pts.delete(e.pointerId)) return;
+          if (down && !down.moved && Date.now() - down.t < 300) {
+            if (lastTap && Date.now() - lastTap.t < 350 && Math.hypot(e.clientX - lastTap.x, e.clientY - lastTap.y) < 30) {
+              sc > 1 ? reset() : setScale(2.5, e.clientX, e.clientY);
+              lastTap = null;
+            } else lastTap = { x: e.clientX, y: e.clientY, t: Date.now() };
+          }
+          down = null;
+        };
+        img.addEventListener('pointerup', up);
+        img.addEventListener('pointercancel', up);
       })();
     </script>
   </body>
